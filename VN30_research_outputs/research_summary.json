@@ -1,0 +1,88 @@
+{
+  "research_periods": {
+    "in_sample_start": "2023-01-01",
+    "in_sample_end_exclusive": "2024-01-01",
+    "out_of_sample_start": "2024-01-01",
+    "out_of_sample_end_exclusive": "2026-01-01"
+  },
+  "baseline_parameters": {
+    "timeframe": "15min",
+    "bb_period": 20,
+    "bb_std": 1.8,
+    "rsi_period": 13,
+    "rsi_oversold": 30,
+    "rsi_overbought": 70,
+    "atr_period": 14,
+    "tp_atr": 4.0,
+    "sl_atr": 1.0,
+    "max_holding_bars": 8
+  },
+  "optimized_parameters": {
+    "timeframe": "60min",
+    "bb_period": 39,
+    "bb_std": 1.2,
+    "rsi_period": 11,
+    "rsi_oversold": 28,
+    "rsi_overbought": 76,
+    "atr_period": 23,
+    "tp_atr": 4.5,
+    "sl_atr": 1.25,
+    "max_holding_bars": 23
+  },
+  "best_objective": 1.3622373451391416,
+  "completed_trials": 94,
+  "metrics": {
+    "Baseline IS": {
+      "initial_capital_vnd": 100000000.0,
+      "final_equity_vnd": 85494493.75225537,
+      "total_return": -0.14505506247744637,
+      "annualized_return": -0.14738449888044824,
+      "sharpe": -2.275603555819359,
+      "max_drawdown": -0.15234292049699127,
+      "win_rate": 0.3172690763052209,
+      "profit_factor": 0.6690932439411417,
+      "trades": 249.0,
+      "average_trade_vnd": -58255.045171665675,
+      "exposure": 0.18488643600084909
+    },
+    "Optimized IS": {
+      "initial_capital_vnd": 100000000.0,
+      "final_equity_vnd": 104639315.10346125,
+      "total_return": 0.0463931510346125,
+      "annualized_return": 0.04832143815255119,
+      "sharpe": 1.0957482322516752,
+      "max_drawdown": -0.03669525323824119,
+      "win_rate": 0.5362318840579711,
+      "profit_factor": 1.3885951546309658,
+      "trades": 69.0,
+      "average_trade_vnd": 67236.45077479939,
+      "exposure": 0.08864954432477216
+    },
+    "Default OOS benchmark": {
+      "initial_capital_vnd": 100000000.0,
+      "final_equity_vnd": 88119954.0510382,
+      "total_return": -0.11880045948961793,
+      "annualized_return": -0.06139984185687686,
+      "sharpe": -0.5739902844069313,
+      "max_drawdown": -0.1792827508538487,
+      "win_rate": 0.32712215320910976,
+      "profit_factor": 0.8918045330833784,
+      "trades": 483.0,
+      "average_trade_vnd": -24596.368424351993,
+      "exposure": 0.18719211822660098
+    },
+    "Optimized OOS": {
+      "initial_capital_vnd": 100000000.0,
+      "final_equity_vnd": 98470415.32045315,
+      "total_return": -0.01529584679546847,
+      "annualized_return": -0.007693130778930302,
+      "sharpe": -0.047746404861716024,
+      "max_drawdown": -0.08923084890727362,
+      "win_rate": 0.425,
+      "profit_factor": 0.9608159867165723,
+      "trades": 120.0,
+      "average_trade_vnd": -12746.53899622454,
+      "exposure": 0.06893787575150301
+    }
+  }
+}

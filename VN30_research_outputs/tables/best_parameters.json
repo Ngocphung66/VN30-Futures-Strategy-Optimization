@@ -1,0 +1,12 @@
+{
+  "timeframe": "60min",
+  "bb_period": 39,
+  "bb_std": 1.2,
+  "rsi_period": 11,
+  "rsi_oversold": 28,
+  "rsi_overbought": 76,
+  "atr_period": 23,
+  "tp_atr": 4.5,
+  "sl_atr": 1.25,
+  "max_holding_bars": 23
+}

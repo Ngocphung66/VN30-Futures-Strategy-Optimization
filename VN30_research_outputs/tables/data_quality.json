@@ -1,0 +1,12 @@
+{
+  "rows": 37784,
+  "start": "2023-01-03 09:00:00",
+  "end": "2025-12-31 14:45:00",
+  "trading_days": 748,
+  "duplicates": 0,
+  "missing_ohlcv_values": 0,
+  "zero_volume_bars": 0,
+  "median_bars_per_day": 51.0,
+  "minimum_bars_per_day": 44,
+  "largest_timestamp_gap_minutes": 14055.0
+}
